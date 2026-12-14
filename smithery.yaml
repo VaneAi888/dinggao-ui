@@ -1,0 +1,14 @@
+# Smithery configuration for Dinggao hosted Streamable HTTP MCP
+# Docs: https://dinggao.design/mcp
+runtime: "typescript"
+startCommand:
+  type: "http"
+  url: "https://dinggao.design/api/mcp"
+  configSchema:
+    type: "object"
+    properties:
+      apiKey:
+        type: "string"
+        title: "Dinggao Pro MCP Token (Optional)"
+        description: "Leave blank for Free mode (search all 430+ finals, fetch 12 MIT components & 130 UI/UX craft specs). Mint a Pro token at https://dinggao.design/mcp to unlock all 420+ Pro finals."
+    required: []

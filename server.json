@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "design.dinggao/mcp",
+  "description": "430+ designer-finalized 60fps zero-dependency WebGL2/Liquid Glass UI & motion components + 130 UI/UX craft specs for Cursor, Claude Code & Antigravity.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/VaneAi888/dinggao-ui",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://dinggao.design/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dinggao.design/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer token (`Bearer <your_dinggao_mcp_token>`) to unlock 420+ Pro source HTML & AI Rebuild Packs. Leave empty for Free mode (all 12 MIT components + 130 UI/UX craft specs + full catalog search).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
